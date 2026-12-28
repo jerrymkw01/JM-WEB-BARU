@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Ilustrasi kerangka analisis IRAC empat langkah">
+  <defs><linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17365e"/><stop offset="1" stop-color="#0b2447"/></linearGradient></defs>
+  <rect width="800" height="500" fill="url(#bg6)"/>
+  <g font-family="Georgia,serif" font-weight="800" text-anchor="middle">
+    <rect x="75" y="150" width="140" height="200" rx="16" fill="#e7c65a"/><text x="145" y="235" font-size="52" fill="#201503">I</text><text x="145" y="285" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#201503">ISSUE</text><text x="145" y="312" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#5c4a12">Isu Hukum</text>
+    <rect x="245" y="150" width="140" height="200" rx="16" fill="#f4efe2"/><text x="315" y="235" font-size="52" fill="#0f2a4a">R</text><text x="315" y="285" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0f2a4a">RULE</text><text x="315" y="312" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#64748b">Aturan</text>
+    <rect x="415" y="150" width="140" height="200" rx="16" fill="#f4efe2"/><text x="485" y="235" font-size="52" fill="#0f2a4a">A</text><text x="485" y="285" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#0f2a4a">APPLICATION</text><text x="485" y="312" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#64748b">Penerapan</text>
+    <rect x="585" y="150" width="140" height="200" rx="16" fill="#0f2a4a" stroke="#e7c65a" stroke-width="3"/><text x="655" y="235" font-size="52" fill="#e7c65a">C</text><text x="655" y="285" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">CONCLUSION</text><text x="655" y="312" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#b8c7dd">Kesimpulan</text>
+  </g>
+  <g fill="#e7c65a"><path d="M222 242 l16 8 -16 8z"/><path d="M392 242 l16 8 -16 8z"/><path d="M562 242 l16 8 -16 8z"/></g>
+  <text x="400" y="120" font-family="Georgia,serif" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">Kerangka Analisis IRAC</text>
+  <text x="400" y="415" font-family="Georgia,serif" font-size="24" font-weight="700" fill="#fff" text-anchor="middle">Menganalisis Kasus Wanprestasi dengan Metode IRAC</text>
+  <text x="400" y="452" font-family="Arial,sans-serif" font-size="15" letter-spacing="3" fill="#c9a227" text-anchor="middle">ISSUE • RULE • APPLICATION • CONCLUSION</text>
+</svg>
